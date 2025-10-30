@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Call Her B: An Infographic Autopsy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #18181b;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 450px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body class="text-zinc-300">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center my-12">
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight text-white text-shadow uppercase">I Call Her B</h1>
+            <p class="text-xl md:text-2xl font-bold text-[#F9C74F] mt-2">An Infographic Autopsy of a Memoir</p>
+            <p class="max-w-3xl mx-auto mt-4 text-zinc-400">This is not a story of what happened. It is the story of the narrator's slow, agonizing, and profound journey of understanding. This is a witness statement from the eye of a hurricane, translated into data.</p>
+        </header>
+
+        <main>
+            <section id="narrative-architecture" class="mb-16">
+                <h2 class="text-3xl font-bold text-center mb-8 text-white">Narrative Architecture</h2>
+                <p class="text-center max-w-2xl mx-auto mb-12 text-zinc-400">The memoir is built on a four-act structure that maps the narrator's progression from a passive victim of chaos to a conscious participant. The journey is not linear, but cyclical, with each act representing a deeper level of understanding.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <div class="bg-white/5 rounded-lg shadow-2xl p-6">
+                        <h3 class="text-xl font-bold mb-4 text-[#F3722C]">Chapter Distribution by Act</h3>
+                        <p class="text-sm text-zinc-400 mb-4">The narrative is front-loaded with the chaotic discovery of B, while the latter acts focus on the intense psychological work of transition and recalibration. Act II contains the story's engine: the building and breaking of the narrator's "system."</p>
+                        <div class="chart-container h-80 md:h-96">
+                            <canvas id="actStructureChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 rounded-lg shadow-2xl p-6">
+                        <h3 class="text-xl font-bold mb-4 text-[#F94144]">The Architecture of Understanding</h3>
+                         <p class="text-sm text-zinc-400 mb-6">The book's core thematic progression tracks the narrator's evolving theories for B's mental state--a journey from documenting a phenomenon to radically accepting it.</p>
+                        <div class="space-y-6 border-l-2 border-dashed border-zinc-600 pl-6">
+                            <div>
+                                <h4 class="font-bold text-lg text-[#F9C74F]">Phase I: The Phenomenon</h4>
+                                <p class="text-sm text-zinc-400">The narrator collects raw data on B's chaos, developing the initial **"Frames" Theory** and identifying the persecutory alter, **"Destiny."**</p>
+                            </div>
+                             <div>
+                                <h4 class="font-bold text-lg text-[#F8961E]">Phase II: The System</h4>
+                                <p class="text-sm text-zinc-400">He becomes a scientist, identifying the **"Leave-Return Cycle"** and developing the **"Sword and Shield"** theory for her trauma-based sexuality, believing his own past is an **"Antidote."**</p>
+                            </div>
+                             <div>
+                                <h4 class="font-bold text-lg text-[#F3722C]">Phase III: The Shattering</h4>
+                                <p class="text-sm text-zinc-400">The system fails. His own **"Reflexive Violence"** proves he is not immune, shattering the illusion that he can logically manage the storm.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg text-[#F94144]">Phase IV: The Recalibration</h4>
+                                <p class="text-sm text-zinc-400">After the final revelation, he abandons the need for a system. The new thesis is born: love is not about fixing, but about **bearing witness.**</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="character-dynamics" class="mb-16">
+                <h2 class="text-3xl font-bold text-center mb-8 text-white">Character Dynamics</h2>
+                <p class="text-center max-w-2xl mx-auto mb-12 text-zinc-400">The story is a volatile triangle of forces: the chaotic, gravitational pull of B; the steady, grounding anchor of Kevin; and the narrator caught between them, trying to find his own center.</p>
+                <div class="bg-white/5 rounded-lg shadow-2xl p-6">
+                    <h3 class="text-xl font-bold mb-4 text-center text-[#90BE6D]">Core Archetype Analysis</h3>
+                    <p class="text-sm text-zinc-400 mb-6 text-center">A comparison of the three central figures across key psychological and narrative axes. The narrator's journey is a slow shift away from B's chaotic axis toward a new kind of internal stability.</p>
+                    <div class="chart-container h-[400px] md:h-[500px]">
+                        <canvas id="characterRadarChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="physics-of-b" class="mb-16">
+                <h2 class="text-3xl font-bold text-center mb-8 text-white">The Physics of B</h2>
+                <p class="text-center max-w-2xl mx-auto mb-12 text-zinc-400">B is not a character; she is a force of nature. Understanding her requires a new vocabulary, a new set of physical laws to explain the beautiful, terrifying, and contradictory mechanics of her being.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white/5 rounded-lg shadow-2xl p-6 flex flex-col">
+                        <h3 class="text-xl font-bold mb-4 text-[#43AA8B]">Composition of B's "Frames"</h3>
+                        <p class="text-sm text-zinc-400 mb-4">B's identity is a kaleidoscope of shifting "frames." The primary host ("Brooklyn") is the core, but is often supplanted by trauma-responses and persecutory alters, each with its own logic and memory.</p>
+                        <div class="chart-container flex-grow">
+                            <canvas id="framesDonutChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 rounded-lg shadow-2xl p-6">
+                        <h3 class="text-xl font-bold mb-4 text-[#577590]">The Push-Pull Cycle</h3>
+                        <p class="text-sm text-zinc-400 mb-6">The relationship operates on a brutal, repeating cycle of intimacy and rejection. This is the addictive, traumatic loop the narrator must learn to survive.</p>
+                        <div class="flex flex-col space-y-4">
+                            <div class="bg-zinc-800 p-4 rounded-lg text-center">
+                                <p class="font-bold text-lg text-white">The PULL</p>
+                                <p class="text-sm text-zinc-300">A moment of transcendent intimacy, profound connection, and shared vulnerability. The "Honeymoon Period."</p>
+                            </div>
+                            <div class="self-center text-3xl font-black text-zinc-500">&darr;</div>
+                             <div class="bg-zinc-800 p-4 rounded-lg text-center">
+                                <p class="font-bold text-lg text-white">The TRIGGER</p>
+                                <p class="text-sm text-zinc-300">An external stressor or an internal shift. A perceived slight, a memory, or a change in "frames."</p>
+                            </div>
+                            <div class="self-center text-3xl font-black text-zinc-500">&darr;</div>
+                             <div class="bg-zinc-800 p-4 rounded-lg text-center">
+                                <p class="font-bold text-lg text-white">The PUSH</p>
+                                <p class="text-sm text-zinc-300">An act of sudden, often cruel, rejection. Disappearance, verbal abuse, or emotional erasure.</p>
+                            </div>
+                            <div class="self-center text-3xl font-black text-zinc-500">&darr;</div>
+                            <div class="bg-zinc-800 p-4 rounded-lg text-center">
+                                <p class="font-bold text-lg text-white">The RETURN</p>
+                                <p class="text-sm text-zinc-300">A tearful, sincere apology and a desperate plea for reconnection, initiating the next "PULL."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="thematic-core" class="mb-16">
+                 <h2 class="text-3xl font-bold text-center mb-8 text-white">Thematic Core</h2>
+                <p class="text-center max-w-2xl mx-auto mb-12 text-zinc-400">The memoir is built around a lexicon of recurring terms and concepts. These are the building blocks of the narrator's "system"--a private language developed to translate the chaos.</p>
+                <div class="bg-white/5 rounded-lg shadow-2xl p-6">
+                    <h3 class="text-xl font-bold text-center mb-4 text-[#F9C74F]">Thematic Keyword Analysis</h3>
+                     <p class="text-sm text-zinc-400 mb-6 text-center">A visualization of the book's core themes. The size of each bubble represents its relative weight and recurrence within the narrative, showing the constant tension between chaos and the search for stability.</p>
+                    <div class="chart-container h-[400px] md:h-[550px]">
+                        <canvas id="thematicBubbleChart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const wrapLabel = (str) => {
+            if (typeof str !== 'string' || str.length <= 16) {
+                return str;
+            }
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).length > 16 && currentLine.length > 0) {
+                    lines.push(currentLine);
+                    currentLine = word;
+                } else {
+                    if (currentLine.length > 0) {
+                        currentLine += ' ' + word;
+                    } else {
+                        currentLine = word;
+                    }
+                }
+            }
+            if (currentLine.length > 0) {
+                lines.push(currentLine);
+            }
+            return lines;
+        };
+
+        const tooltipConfig = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                              return label.join(' ');
+                            } else {
+                              return label;
+                            }
+                        }
+                    }
+                }
+            }
+        };
+
+        const palette = {
+            red: '#F94144',
+            orange: '#F3722C',
+            darkOrange: '#F8961E',
+            yellow: '#F9C74F',
+            green: '#90BE6D',
+            teal: '#43AA8B',
+            blue: '#577590',
+            text: '#e4e4e7',
+            textDark: '#a1a1aa'
+        };
+
+        Chart.defaults.color = palette.text;
+        Chart.defaults.borderColor = 'rgba(255, 255, 255, 0.1)';
+
+        const actData = {
+            labels: ['Act I', 'Act II', 'Act III', 'Act IV'],
+            datasets: [{
+                label: 'Chapters',
+                data: [8, 12, 8, 12],
+                backgroundColor: [palette.green, palette.darkOrange, palette.blue, palette.red],
+                borderWidth: 0
+            }]
+        };
+
+        new Chart(document.getElementById('actStructureChart'), {
+            type: 'bar',
+            data: actData,
+            options: {
+                ...tooltipConfig,
+                indexAxis: 'y',
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        stacked: true,
+                        grid: { color: 'rgba(255, 255, 255, 0.1)'},
+                        ticks: { color: palette.textDark }
+                    },
+                    y: {
+                        stacked: true,
+                         grid: { display: false },
+                         ticks: { color: palette.text }
+                    }
+                },
+                plugins: {
+                    ...tooltipConfig.plugins,
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+
+        const radarData = {
+            labels: ['Chaos', 'Stability', 'Agency', 'Vulnerability', 'Hope'],
+            datasets: [
+                {
+                    label: 'Narrator',
+                    data: [6, 4, 5, 8, 6],
+                    backgroundColor: 'rgba(249, 199, 79, 0.2)',
+                    borderColor: palette.yellow,
+                    pointBackgroundColor: palette.yellow,
+                },
+                {
+                    label: 'B (The Hurricane)',
+                    data: [10, 1, 7, 9, 4],
+                    backgroundColor: 'rgba(249, 65, 68, 0.2)',
+                    borderColor: palette.red,
+                    pointBackgroundColor: palette.red,
+                },
+                {
+                    label: 'Kevin (The Anchor)',
+                    data: [3, 9, 6, 7, 5],
+                    backgroundColor: 'rgba(87, 117, 144, 0.2)',
+                    borderColor: palette.blue,
+                    pointBackgroundColor: palette.blue,
+                }
+            ]
+        };
+
+        new Chart(document.getElementById('characterRadarChart'), {
+            type: 'radar',
+            data: radarData,
+            options: {
+                ...tooltipConfig,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
+                        grid: { color: 'rgba(255, 255, 255, 0.1)' },
+                        pointLabels: {
+                           color: palette.text,
+                           font: { size: 12 }
+                        },
+                        ticks: {
+                            color: palette.textDark,
+                            backdropColor: 'transparent',
+                            stepSize: 2
+                        }
+                    }
+                },
+                plugins: {
+                    ...tooltipConfig.plugins,
+                    legend: {
+                        labels: {
+                            color: palette.text,
+                            font: { size: 14 }
+                        }
+                    }
+                }
+            }
+        });
+
+        const framesData = {
+            labels: ['The Host (Brooklyn)', 'The Persecutor (Destiny)', 'The Stranger', 'Misc. Fragments (e.g., "Billie Eilish")'],
+            datasets: [{
+                label: 'Prevalence',
+                data: [65, 15, 10, 10],
+                backgroundColor: [palette.teal, palette.red, palette.blue, palette.darkOrange],
+                borderColor: '#18181b',
+                borderWidth: 4,
+            }]
+        };
+
+        new Chart(document.getElementById('framesDonutChart'), {
+            type: 'doughnut',
+            data: framesData,
+            options: {
+                ...tooltipConfig,
+                maintainAspectRatio: false,
+                plugins: {
+                    ...tooltipConfig.plugins,
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: palette.text,
+                            boxWidth: 20
+                        }
+                    }
+                }
+            }
+        });
+        
+        const bubbleData = {
+            datasets: [{
+                label: 'Thematic Keywords',
+                data: [
+                    { x: 10, y: 15, r: 35, label: 'Chaos' },
+                    { x: 25, y: 30, r: 28, label: 'Love' },
+                    { x: 45, y: 10, r: 25, label: 'Trauma' },
+                    { x: 70, y: 25, r: 22, label: 'Quiet' },
+                    { x: 50, y: 40, r: 20, label: 'Anchor' },
+                    { x: 30, y: 50, r: 18, label: 'Frame' },
+                    { x: 80, y: 5, r: 17, label: 'Wreckage' },
+                    { x: 60, y: 55, r: 19, label: 'Storm' },
+                    { x: 15, y: 65, r: 16, label: 'System' },
+                    { x: 40, y: 70, r: 15, label: 'Survival' },
+                ],
+                backgroundColor: [
+                    palette.red, palette.yellow, palette.darkOrange, palette.blue, 
+                    palette.teal, palette.orange, palette.blue, palette.red, 
+                    palette.green, palette.darkOrange
+                ].map(color => color + 'BF')
+            }]
+        };
+
+        new Chart(document.getElementById('thematicBubbleChart'), {
+            type: 'bubble',
+            data: bubbleData,
+            options: {
+                maintainAspectRatio: false,
+                scales: {
+                    x: { display: false },
+                    y: { display: false }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                const dataPoint = context.raw;
+                                return `${dataPoint.label}: Weight ${dataPoint.r}`;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
+
+
